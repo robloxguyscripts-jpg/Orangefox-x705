@@ -97,9 +97,12 @@ TW_INPUT_BLACKLIST := "hbtp_vm"
 TW_USE_TOOLBOX := true
 
 # Landscape UI for YT-X705X (1200x1920 panel)
-TW_THEME := landscape_hdpi
-TARGET_SCREEN_WIDTH := 1920
-TARGET_SCREEN_HEIGHT := 1200
 
 # OrangeFox brightness requirement
 TW_MAX_BRIGHTNESS := 255
+
+# Portrait 1200x1920 OrangeFox/TWRP theme
+TW_THEME := portrait_hdpi
+TARGET_SCREEN_WIDTH := 1200
+TARGET_SCREEN_HEIGHT := 1920
+TW_CUSTOM_DPI := 320
